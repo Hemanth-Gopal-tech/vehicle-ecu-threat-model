@@ -1,0 +1,61 @@
+Vehicle ECU Threat Model (STRIDE-Based)
+
+Project Overview
+
+This project presents a simplified threat model for an Automotive Engine Control Unit (ECU).  
+The objective is to identify potential security threats and propose mitigations using the STRIDE methodology.
+
+This project demonstrates practical cybersecurity application in automotive systems and aligns conceptually with ISO/SAE 21434 principles.
+
+---
+
+ Scope
+
+Target System: Engine Control Unit (ECU)
+
+Included Components:
+- CAN Bus communication
+- OBD-II interface
+- Firmware update mechanism
+- Diagnostic services
+- Connected ECUs
+
+Out of Scope:
+- Cloud backend
+- Manufacturing supply chain deep dive
+- Hardware-level side-channel attacks
+
+---
+
+Methodology Used
+
+- STRIDE Threat Modeling
+- Basic qualitative risk assessment
+- Security control classification (Preventive, Detective, Corrective)
+
+---
+
+Documentation Structure
+
+- system-overview.md
+- assets.md
+- attack-surface.md
+- stride-analysis.md
+- risk-assessment.md
+- mitigations.md
+
+---
+Key Security Themes
+
+- Secure Boot
+- Firmware Signing
+- CAN Message Authentication
+- Intrusion Detection
+- Secure Diagnostics
+
+
+Author
+[Hemanth Gopal]
+
+Disclaimer
+This is a simplified educational threat model intended for learning and portfolio demonstration purposes.
